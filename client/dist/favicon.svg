@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="signalGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#ef4444"/>
+      <stop offset="40%" style="stop-color:#f59e0b"/>
+      <stop offset="60%" style="stop-color:#84cc16"/>
+      <stop offset="80%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Signal bars -->
+  <rect x="4" y="22" width="4" height="10" fill="url(#signalGrad)" rx="1"/>
+  <rect x="10" y="16" width="4" height="16" fill="url(#signalGrad)" rx="1"/>
+  <rect x="16" y="10" width="4" height="22" fill="url(#signalGrad)" rx="1"/>
+  <rect x="22" y="6" width="4" height="26" fill="url(#signalGrad)" rx="1"/>
+  <rect x="28" y="2" width="4" height="30" fill="url(#signalGrad)" rx="1"/>
+  <!-- Signal waves -->
+  <path d="M14 26 Q17 20 20 26" stroke="#10b981" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M18 30 Q22 22 26 30" stroke="#10b981" stroke-width="2" fill="none" opacity="0.4"/>
+</svg>

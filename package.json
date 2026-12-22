@@ -1,0 +1,22 @@
+{
+  "name": "signalmap",
+  "version": "1.0.0",
+  "description": "Local-first Wi-Fi Signal Strength & Room Heatmap Web App for Windows 11",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "vitest": "^2.0.5"
+  }
+}
